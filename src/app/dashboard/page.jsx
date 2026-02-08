@@ -5,6 +5,7 @@ export default function Dashboard() {
     <div>
       <div>
         <Title>Dashboard</Title>
+        <p>Dashboard</p>
       </div>
     </div>
   );
